@@ -15,12 +15,24 @@ rainy@github:~$ cat /etc/motd
 "Just keep myself. Learning in AI." · #开源 #竞赛 #AI创造
 
 rainy@github:~$ uptime
-up since 2025-07 · 4 public repos · still compiling...
+up since 2025-07 · still compiling...
 ```
+
+<div align="center">
+
+<!-- 动态状态条：数字由 GitHub 实时提供，不用手改。
+     任何一块裂图就删掉对应那行，正文完全不受影响。
+     注：绿色用 #2EA043 而不是 #00FF41 —— shields 的文字固定白色，霓虹绿底上读不清。 -->
+
+![LAST COMMIT](https://img.shields.io/github/last-commit/Rainy4545/Rainy4545?style=for-the-badge&label=LAST%20COMMIT&color=2EA043&labelColor=0d1117)
+![FOLLOWERS](https://img.shields.io/github/followers/Rainy4545?style=for-the-badge&logo=github&label=FOLLOWERS&color=2EA043&labelColor=0d1117)
+![STATUS](https://img.shields.io/badge/STATUS-BUILDING-2EA043?style=for-the-badge&labelColor=0d1117)
+
+</div>
 
 ---
 
-### `>_` 身份
+## `01` 身份
 
 - 🎯 **定位** · 致力于用 AI 辅助创建世界的普通人
 - 💻 **语言** · C · C++ · Python · SQL · HTML · JavaScript · TypeScript
@@ -31,7 +43,18 @@ up since 2025-07 · 4 public repos · still compiling...
 
 ---
 
-### 🔭 正在深潜
+## `02` 在造什么
+
+一条从数据到产品的管线：
+
+```mermaid
+flowchart LR
+    A["地理 / 产业数据"] --> B["GIS 检索 · 天地图"]
+    B --> C["AI 智能体 · 千问"]
+    C --> D["前端 · React 19 / TS"]
+    D --> E["服务 · FastAPI"]
+    E --> F[(PostgreSQL)]
+```
 
 | 方向 | 现在到哪一步 |
 |---|---|
@@ -41,32 +64,55 @@ up since 2025-07 · 4 public repos · still compiling...
 
 ---
 
-### 🧰 技术栈
+## `03` 技术栈
 
-**Languages**
+<!-- 语言徽章由 scripts/update-profile.mjs 从各仓库的真实语言字节统计自动生成，
+     projects.json 里的 declaredLanguages 作为补充（比如正在学、但还没提交过的语言）。
+     框架和工具链 GitHub 拿不到，只能在 projects.json 的 stack / toolchain 里声明。 -->
 
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-PostgreSQL-336791?logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+<div align="center">
 
-**Tools & Build**
+**语言**（自动统计）
 
-![CMake](https://img.shields.io/badge/CMake-064F8C?logo=cmake&logoColor=white)
-![MinGW-w64](https://img.shields.io/badge/MinGW--w64-Windows-0078D6?logo=windows&logoColor=white)
-![vcpkg](https://img.shields.io/badge/vcpkg-package%20manager-5C2D91?logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![gdb](https://img.shields.io/badge/gdb-debugger-A42E2B?logo=gnu&logoColor=white)
+<!-- LANG:START -->
+
+![Stack](https://skillicons.dev/icons?i=c,cpp,python,ts,html,css,bash,postgres)
+
+<!-- LANG:END -->
+
+**框架 & 数据**
+
+<!-- STACK:START -->
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![千问 AI](https://img.shields.io/badge/千问_AI-6E4AFF?style=flat-square)
+![天地图 GIS](https://img.shields.io/badge/天地图_GIS-2E7D32?style=flat-square)
+
+<!-- STACK:END -->
+
+**构建 & 调试**
+
+<!-- TOOLS:START -->
+
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![MinGW-w64](https://img.shields.io/badge/MinGW--w64-0078D6?style=flat-square&logo=windows&logoColor=white)
+![vcpkg](https://img.shields.io/badge/vcpkg-5C2D91?style=flat-square)
+![gdb](https://img.shields.io/badge/gdb-A42E2B?style=flat-square&logo=gnu&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+<!-- TOOLS:END -->
+
+</div>
 
 ---
 
-### 🚀 精选项目
+## `04` 精选项目
 
-<!-- 这张表由 scripts/update-projects.mjs 自动生成：每次 push + 每天定时各刷一次。
-     改 projects.json 就能调顺序和中英文简介；新发布的仓库会自动补到表尾。 -->
+<!-- 这张表由 scripts/update-profile.mjs 自动生成：每次 push + 每天定时各刷一次。
+     改 projects.json 就能调顺序和中英文简介；新发布的仓库会自动补到表尾，
+     做过的项目即使仓库下线了也留在台账里（标记为「已归档」）。 -->
 
 <!-- PROJECTS:START -->
 
@@ -83,30 +129,49 @@ up since 2025-07 · 4 public repos · still compiling...
 
 ---
 
-### 📊 数据面板
+## `05` 成就
 
-<!-- 下面的数字是静态事实，改仓库/关注者后手动改这一行即可；它不依赖任何第三方服务，
-     所以永远不会裂图。 -->
+<div align="center">
+
+<!-- 这些是「做过什么」的项目标签，不是获奖记录 —— 不写名次、不写奖级。 -->
+
+![社会实践](https://img.shields.io/badge/🏆_社会实践-疆小岚足迹地图-2EA043?style=for-the-badge&labelColor=0d1117)
+![大赛](https://img.shields.io/badge/🏅_大赛参赛-景德镇产业分析-2EA043?style=for-the-badge&labelColor=0d1117)
+![全栈](https://img.shields.io/badge/🧩_全栈项目-永州研学平台-2EA043?style=for-the-badge&labelColor=0d1117)
+![学习](https://img.shields.io/badge/📡_持续学习-系统编程_×_AI_工程化-2EA043?style=for-the-badge&labelColor=0d1117)
+
+</div>
+
+---
+
+## `06` 数据面板
+
+<!-- 数字全部从 GitHub 实时统计：仓库数、关注者、星标、起算月、语言分布。
+     这段是纯文本 + 代码块，不依赖任何第三方，永远不会裂图。 -->
+
+<!-- SYSINFO:START -->
 
 ```console
 rainy@github:~$ sysinfo
 ┌────────────────────────────────────────────────────────────┐
-│ REPOS       4    FOLLOWERS   1                             │
-│ FEATURED    3    STARS       0                             │
-│ SINCE       2025-07                                        │
-│ FOCUS       GIS · AI agent · data viz                      │
+│ REPOS       3    FOLLOWERS   1                             │
+│ PROJECTS    3    STARS       0                             │
+│ ARCHIVED    0    SINCE       2025-07                       │
+│ FOCUS       GIS · AI 智能体 · 数据可视化                   │
 ├─ REPOS BY LANGUAGE ────────────────────────────────────────┤
-│ HTML         ██████████████████████  2                     │
-│ TypeScript   ███████████             1                     │
+│ HTML         ████████████████████  2                       │
+│ TypeScript   ██████████            1                       │
 └────────────────────────────────────────────────────────────┘
 ```
 
+<!-- SYSINFO:END -->
+
 <div align="center">
 
-<!-- 三张动态卡片是 best-effort：由第三方 Vercel 实例实时渲染，可能限流或超时。
+<!-- 三张动态卡片是 best-effort：第三方 Vercel 实例实时渲染，可能限流或超时。
      如果整块裂图：① 把地址里的 v=2 改成 v=3 可强制绕过 camo 缓存重取；
-     ② 仍然不行就删掉对应那一行，本页信息不受影响（上面的静态面板已经覆盖了同样内容）。
-     Trophy 若显示低等级属正常：本账号贡献量少，荣誉墙本身说明不了水平。 -->
+     ② 仍然不行就删掉对应那一行，本节信息不受影响（上面的静态面板已覆盖同样内容）。 -->
+
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Rainy4545&show_icons=true&theme=github_dark&hide_rank=true&locale=cn&card_width=440&v=2)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rainy4545&layout=compact&theme=github_dark&locale=cn&card_width=320&v=2)
 
@@ -117,7 +182,7 @@ rainy@github:~$ sysinfo
 
 ---
 
-### 🎲 彩蛋 · 让 AI 吐槽我的 GitHub
+## `07` 彩蛋 · 让 AI 吐槽我的 GitHub
 
 <details>
 <summary>🔒 第三方内容 · 点开看彩蛋（文案不受本人控制，仅供娱乐）</summary>
@@ -136,6 +201,6 @@ rainy@github:~$ sysinfo
 
 <div align="center">
 
-![Visitor count](https://komarev.com/ghpvc/?username=Rainy4545&color=00FF41&label=ACCESS+COUNT&style=flat-square)
+![Visitor count](https://komarev.com/ghpvc/?username=Rainy4545&color=00FF41&label=ACCESS+COUNT&style=for-the-badge)
 
 </div>
