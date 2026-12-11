@@ -29,6 +29,22 @@ jobs:
         with:
           node-version: '20'
 
+      # 缺文件时给出明确提示，而不是一句看不懂的 exit code 1
+      - name: Check required files
+        run: |
+          missing=0
+          for f in README.md README.en.md projects.json scripts/update-profile.mjs; do
+            if [ ! -f "$f" ]; then
+              echo "::error file=$f::缺少 $f —— 这个文件必须放在仓库根目录"
+              missing=1
+            fi
+          done
+          if [ "$missing" -ne 0 ]; then
+            echo "::error::上传缺失文件后再点一次 Run workflow"
+            exit 1
+          fi
+          echo "node $(node -v) · 文件齐全"
+
       - name: Regenerate README blocks
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
