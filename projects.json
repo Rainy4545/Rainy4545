@@ -1,0 +1,49 @@
+{
+  "exclude": ["Rainy4545"],
+  "maxItems": 8,
+
+  "fallback": {
+    "icon": "📦",
+    "descZh": "（这个仓库还没写简介）",
+    "descEn": "(no description yet)",
+    "stack": "—"
+  },
+
+  "focusZh": "GIS · AI 智能体 · 数据可视化",
+  "focusEn": "GIS · AI agent · data viz",
+
+  "declaredLanguages": ["C", "C++", "Python", "SQL"],
+  "stack": ["React", "FastAPI", "PostgreSQL", "千问 AI", "天地图 GIS"],
+  "toolchain": ["CMake", "MinGW-w64", "vcpkg", "gdb", "Git"],
+
+  "featured": [
+    {
+      "repo": "Yongzhou-Research-and-Study-Platform",
+      "icon": "🗺",
+      "nameZh": "永州研学平台",
+      "nameEn": "Yongzhou Study Platform",
+      "descZh": "沉浸式地理人文研学平台：天地图 GIS + 千问 AI 智能体",
+      "descEn": "Immersive geo-humanities study platform: Tianditu GIS + Qwen AI agent",
+      "stack": "React 19 · TypeScript · FastAPI · PostgreSQL"
+    },
+    {
+      "repo": "Jingdezhen-Ceramic-Industry-Analysis-Front-End-Website",
+      "icon": "🏺",
+      "nameZh": "景德镇陶瓷产业分析",
+      "nameEn": "Jingdezhen Ceramic Industry Analysis",
+      "descZh": "大赛项目：多页面产业分析前端，含 GIS 分析页",
+      "descEn": "Competition project: multi-page industry analysis frontend with a GIS page",
+      "stack": "HTML · CSS · JavaScript"
+    },
+    {
+      "repo": "jxlshsj",
+      "icon": "📍",
+      "nameZh": "疆小岚智绘国安足迹地图",
+      "nameEn": "Xinjiang Footprint Map",
+      "descZh": "2026 暑假社会实践足迹地图，按点位记录实践路线",
+      "descEn": "2026 summer social-practice footprint map, recorded waypoint by waypoint",
+      "stack": "HTML · 地图可视化",
+      "stackEn": "HTML · Map visualization"
+    }
+  ]
+}
