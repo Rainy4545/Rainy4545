@@ -35,12 +35,12 @@ up since 2025-07 · still compiling...
 
 ## `01` Identity
 
-- 🎯 **Role** · An ordinary person building the world with AI-assisted creation
-- 💻 **Languages** · C · C++ · Python · SQL · HTML · JavaScript · TypeScript
-- 🛠 **Toolchain** · CMake · MinGW-w64 · vcpkg · Git · gdb
-- 📡 **Learning** · C/C++ systems programming · AI engineering
-- 🔑 **Keywords** · `#OpenSource` `#Competition` `#AIcreation`
-- 📬 **Contact** · [rai9792284@gmail.com](mailto:rai9792284@gmail.com)
+- 🎯 `Role` · An ordinary person building the world with AI-assisted creation
+- 💻 `Languages` · C · C++ · Python · SQL · HTML · JavaScript · TypeScript
+- 🛠 `Toolchain` · CMake · MinGW-w64 · vcpkg · Git · gdb
+- 📡 `Learning` · C/C++ systems programming · AI engineering
+- 🔑 `Keywords` · `#OpenSource` `#Competition` `#AIcreation`
+- 📬 `Contact` · [rai9792284@gmail.com](mailto:rai9792284@gmail.com)
 
 ---
 
@@ -74,7 +74,7 @@ flowchart LR
 
 <div align="center">
 
-**Languages** (counted automatically)
+**Languages**
 
 <!-- LANG:START -->
 
@@ -156,39 +156,37 @@ flowchart LR
 
 ```console
 rainy@github:~$ sysinfo
-┌────────────────────────────────────────────────────────────┐
-│ REPOS       3    FOLLOWERS   1                             │
-│ PROJECTS    3    STARS       0                             │
-│ ARCHIVED    0    SINCE       2025-07                       │
-│ FOCUS       GIS · AI agent · data viz                      │
-├─ REPOS BY LANGUAGE ────────────────────────────────────────┤
-│ HTML         ████████████████████  2                       │
-│ TypeScript   ██████████            1                       │
-└────────────────────────────────────────────────────────────┘
+  REPOS       3     FOLLOWERS   1
+  PROJECTS    3     STARS       0
+  ARCHIVED    0     SINCE       2025-07
+  FOCUS       GIS · AI agent · data viz
+
+  REPOS BY LANGUAGE
+    HTML         ████████████████████  2
+    TypeScript   ██████████            1
 ```
 
 <!-- SYSINFO:END -->
 
-<div align="center">
+<sub>Plain-text snapshot · refreshed daily · zero third-party image dependencies</sub>
 
-<!-- Best-effort: rendered live by third-party Vercel instances that can rate-limit or time out.
-     If they break: bump v=2 to v=3 to bypass the camo cache, or delete the failing line.
-     Nothing above depends on these. -->
+<!-- This used to hold three third-party cards (github-readme-stats ×2 + github-profile-trophy).
+     As of 2026-12 they are all dead: GitHub's camo proxy cannot fetch *.vercel.app and the page
+     renders "Error Fetching Resource" instead. That is a server-side failure of overloaded public
+     instances — nothing on your side, and no cache-busting trick fixes it.
+     To try again, uncomment the three lines below (they will most likely still be broken):
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Rainy4545&show_icons=true&theme=github_dark&hide_rank=true&locale=en&card_width=440&v=2)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rainy4545&layout=compact&theme=github_dark&locale=en&card_width=320&v=2)
-
-<!-- Backup endpoint: https://trophy.ryglcloud.net/?username=Rainy4545 -->
-![Trophy](https://github-profile-trophy-liard-delta.vercel.app/?username=Rainy4545&theme=algolia&no-frame=true&column=4&margin-w=8&v=2)
-
-</div>
+     ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Rainy4545&show_icons=true&theme=github_dark&hide_rank=true&locale=en&card_width=440)
+     ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rainy4545&layout=compact&theme=github_dark&locale=en&card_width=320)
+     ![Trophy](https://github-profile-trophy-liard-delta.vercel.app/?username=Rainy4545&theme=algolia&no-frame=true&column=4&margin-w=8)
+-->
 
 ---
 
 ## `07` Easter Egg · Let AI roast my GitHub
 
 <details>
-<summary>🔒 Third-party content · click to open (text is not under my control, purely for fun)</summary>
+<summary>🔒 Click to open · third-party content, for fun only</summary>
 
 <br/>
 
@@ -204,6 +202,6 @@ rainy@github:~$ sysinfo
 
 <div align="center">
 
-![Visitor count](https://komarev.com/ghpvc/?username=Rainy4545&color=00FF41&label=ACCESS+COUNT&style=for-the-badge)
+![Visitor count](https://komarev.com/ghpvc/?username=Rainy4545&color=2EA043&label=ACCESS+COUNT&style=for-the-badge)
 
 </div>
