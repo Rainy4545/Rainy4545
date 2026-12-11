@@ -34,12 +34,12 @@ up since 2025-07 · still compiling...
 
 ## `01` 身份
 
-- 🎯 **定位** · 致力于用 AI 辅助创建世界的普通人
-- 💻 **语言** · C · C++ · Python · SQL · HTML · JavaScript · TypeScript
-- 🛠 **工具链** · CMake · MinGW-w64 · vcpkg · Git · gdb
-- 📡 **正在学** · C/C++ 系统编程 · AI 工程化
-- 🔑 **关键词** · `#开源` `#竞赛` `#AI创造`
-- 📬 **联系** · [rai9792284@gmail.com](mailto:rai9792284@gmail.com)
+- 🎯 `定位` · 致力于用 AI 辅助创建世界的普通人
+- 💻 `语言` · C · C++ · Python · SQL · HTML · JavaScript · TypeScript
+- 🛠 `工具链` · CMake · MinGW-w64 · vcpkg · Git · gdb
+- 📡 `正在学` · C/C++ 系统编程 · AI 工程化
+- 🔑 `关键词` · `#开源` `#竞赛` `#AI创造`
+- 📬 `联系` · [rai9792284@gmail.com](mailto:rai9792284@gmail.com)
 
 ---
 
@@ -72,7 +72,7 @@ flowchart LR
 
 <div align="center">
 
-**语言**（自动统计）
+**语言**
 
 <!-- LANG:START -->
 
@@ -153,39 +153,37 @@ flowchart LR
 
 ```console
 rainy@github:~$ sysinfo
-┌────────────────────────────────────────────────────────────┐
-│ REPOS       3    FOLLOWERS   1                             │
-│ PROJECTS    3    STARS       0                             │
-│ ARCHIVED    0    SINCE       2025-07                       │
-│ FOCUS       GIS · AI 智能体 · 数据可视化                   │
-├─ REPOS BY LANGUAGE ────────────────────────────────────────┤
-│ HTML         ████████████████████  2                       │
-│ TypeScript   ██████████            1                       │
-└────────────────────────────────────────────────────────────┘
+  REPOS       3     FOLLOWERS   1
+  PROJECTS    3     STARS       0
+  ARCHIVED    0     SINCE       2025-07
+  FOCUS       GIS · AI 智能体 · 数据可视化
+
+  REPOS BY LANGUAGE
+    HTML         ████████████████████  2
+    TypeScript   ██████████            1
 ```
 
 <!-- SYSINFO:END -->
 
-<div align="center">
+<sub>纯文本快照 · 每日自动刷新 · 零第三方图片依赖</sub>
 
-<!-- 三张动态卡片是 best-effort：第三方 Vercel 实例实时渲染，可能限流或超时。
-     如果整块裂图：① 把地址里的 v=2 改成 v=3 可强制绕过 camo 缓存重取；
-     ② 仍然不行就删掉对应那一行，本节信息不受影响（上面的静态面板已覆盖同样内容）。 -->
+<!-- 这里原本有三张第三方卡片（github-readme-stats ×2 + github-profile-trophy）。
+     2026-12 实测已全部不可用：GitHub 的 camo 代理取不到 *.vercel.app，
+     页面直接渲染出 "Error Fetching Resource"。这是公共实例长期过载导致的服务端失败，
+     不是你这边的问题，改 v=N 换缓存键也救不回来。
+     想再试一次就把下面三行取消注释，但大概率还是坏的：
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Rainy4545&show_icons=true&theme=github_dark&hide_rank=true&locale=cn&card_width=440&v=2)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rainy4545&layout=compact&theme=github_dark&locale=cn&card_width=320&v=2)
-
-<!-- 备用端点：https://trophy.ryglcloud.net/?username=Rainy4545 -->
-![Trophy](https://github-profile-trophy-liard-delta.vercel.app/?username=Rainy4545&theme=algolia&no-frame=true&column=4&margin-w=8&v=2)
-
-</div>
+     ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Rainy4545&show_icons=true&theme=github_dark&hide_rank=true&locale=cn&card_width=440)
+     ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rainy4545&layout=compact&theme=github_dark&locale=cn&card_width=320)
+     ![Trophy](https://github-profile-trophy-liard-delta.vercel.app/?username=Rainy4545&theme=algolia&no-frame=true&column=4&margin-w=8)
+-->
 
 ---
 
 ## `07` 彩蛋 · 让 AI 吐槽我的 GitHub
 
 <details>
-<summary>🔒 第三方内容 · 点开看彩蛋（文案不受本人控制，仅供娱乐）</summary>
+<summary>🔒 点开看彩蛋 · 第三方内容，仅供娱乐</summary>
 
 <br/>
 
@@ -201,6 +199,6 @@ rainy@github:~$ sysinfo
 
 <div align="center">
 
-![Visitor count](https://komarev.com/ghpvc/?username=Rainy4545&color=00FF41&label=ACCESS+COUNT&style=for-the-badge)
+![Visitor count](https://komarev.com/ghpvc/?username=Rainy4545&color=2EA043&label=ACCESS+COUNT&style=for-the-badge)
 
 </div>
