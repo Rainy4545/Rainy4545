@@ -354,33 +354,14 @@ function renderDeclared(list) {
 
 /* ---------- 数据面板 ---------- */
 
-const BOX_INNER = 58;
-
-// 等宽字体里 CJK / 全角字符占两列，.padEnd 数的是码元，直接用会错位
-const isWide = (ch) => {
-  const c = ch.codePointAt(0);
-  return (
-    (c >= 0x1100 && c <= 0x115f) ||
-    (c >= 0x2e80 && c <= 0xa4cf) ||
-    (c >= 0xac00 && c <= 0xd7a3) ||
-    (c >= 0xf900 && c <= 0xfaff) ||
-    (c >= 0xfe30 && c <= 0xfe6f) ||
-    (c >= 0xff00 && c <= 0xff60) ||
-    (c >= 0xffe0 && c <= 0xffe6) ||
-    (c >= 0x20000 && c <= 0x3fffd)
-  );
-};
-const dwidth = (s) => [...s].reduce((n, ch) => n + (isWide(ch) ? 2 : 1), 0);
-const dwidthPad = (s, w) => s + ' '.repeat(Math.max(0, w - dwidth(s)));
-
-const boxLine = (s) => `│ ${dwidthPad(String(s), BOX_INNER)} │`;
-const boxTop = () => `┌${'─'.repeat(BOX_INNER + 2)}┐`;
-const boxBot = () => `└${'─'.repeat(BOX_INNER + 2)}┘`;
-const boxSec = (t) => `├─ ${t} ${'─'.repeat(BOX_INNER - 1 - t.length)}┤`;
+// 这里刻意不画右边框：GitHub 的字体栈里 ─ │ 这类制表符会落到回退字体，
+// 宽度和普通字符对不上，一画边框就歪。不留右边框，就没有「要对齐的东西」。
+const IND = '  ';
+const col = (s, n) => String(s).padEnd(n);
 
 function barRow(label, n, max, width) {
   const fill = max > 0 ? Math.max(1, Math.round((n / max) * width)) : 0;
-  return `${label.padEnd(13)}${'█'.repeat(fill).padEnd(width + 2)}${n}`;
+  return `${IND}  ${col(label, 13)}${'█'.repeat(fill).padEnd(width + 2)}${n}`;
 }
 
 function renderSysinfo({ user, visible, rows, stats }, config, lang) {
@@ -389,21 +370,24 @@ function renderSysinfo({ user, visible, rows, stats }, config, lang) {
   const focus = (lang === 'zh' ? config.focusZh : config.focusEn) ?? '—';
   const archived = rows.filter((r) => r.archived).length;
 
+  const pair = (a, av, b, bv) =>
+    `${IND}${col(a, 12)}${col(av, 6)}${col(b, 12)}${bv}`;
+
   const lines = [
-    boxTop(),
-    boxLine(`${'REPOS'.padEnd(12)}${String(visible.length).padEnd(5)}${'FOLLOWERS'.padEnd(12)}${user?.followers ?? 0}`),
-    boxLine(`${'PROJECTS'.padEnd(12)}${String(rows.length).padEnd(5)}${'STARS'.padEnd(12)}${stars}`),
-    boxLine(`${'ARCHIVED'.padEnd(12)}${String(archived).padEnd(5)}${'SINCE'.padEnd(12)}${since}`),
-    boxLine(`${'FOCUS'.padEnd(12)}${focus}`),
+    pair('REPOS', visible.length, 'FOLLOWERS', user?.followers ?? 0),
+    pair('PROJECTS', rows.length, 'STARS', stars),
+    pair('ARCHIVED', archived, 'SINCE', since),
+    `${IND}${col('FOCUS', 12)}${focus}`,
+    '',
+    `${IND}REPOS BY LANGUAGE`,
   ];
 
   const top = stats.slice(0, 3);
   if (top.length) {
     const max = top[0][1];
-    lines.push(boxSec('REPOS BY LANGUAGE'));
-    for (const [name, n] of top) lines.push(boxLine(barRow(name, n, max, 20)));
+    for (const [name, n] of top) lines.push(barRow(name, n, max, 20));
   }
-  lines.push(boxBot());
+
   const fence = '```';
   return `${fence}console\nrainy@github:~$ sysinfo\n${lines.join('\n')}\n${fence}`;
 }
