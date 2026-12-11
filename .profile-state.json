@@ -1,0 +1,35 @@
+{
+  "repos": {
+    "jxlshsj": {
+      "name": "jxlshsj",
+      "url": "https://github.com/Rainy4545/jxlshsj",
+      "desc": "疆小岚智绘国安2026暑假社会实践足迹地图",
+      "language": "HTML",
+      "pushedAt": "2026-08-29T09:40:41Z",
+      "lastSeen": "2026-12-11"
+    },
+    "Yongzhou-Research-and-Study-Platform": {
+      "name": "Yongzhou-Research-and-Study-Platform",
+      "url": "https://github.com/Rainy4545/Yongzhou-Research-and-Study-Platform",
+      "desc": "永州研学平台，研学平台全栈技术框架",
+      "language": "TypeScript",
+      "pushedAt": "2026-06-05T13:58:48Z",
+      "lastSeen": "2026-12-11"
+    },
+    "Jingdezhen-Ceramic-Industry-Analysis-Front-End-Website": {
+      "name": "Jingdezhen-Ceramic-Industry-Analysis-Front-End-Website",
+      "url": "https://github.com/Rainy4545/Jingdezhen-Ceramic-Industry-Analysis-Front-End-Website",
+      "desc": "展示大赛项目-景德镇陶瓷产业分析网站",
+      "language": "HTML",
+      "pushedAt": "2025-07-22T11:58:19Z",
+      "lastSeen": "2026-12-11"
+    }
+  },
+  "languages": [
+    "TypeScript",
+    "HTML",
+    "Python",
+    "CSS",
+    "Shell"
+  ]
+}
