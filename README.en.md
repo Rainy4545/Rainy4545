@@ -156,7 +156,7 @@ flowchart LR
 
 ```console
 rainy@github:~$ sysinfo
-  REPOS       3     FOLLOWERS   1
+  REPOS       3     FOLLOWERS   2
   PROJECTS    3     STARS       0
   ARCHIVED    0     SINCE       2025-07
   FOCUS       GIS · AI agent · data viz
