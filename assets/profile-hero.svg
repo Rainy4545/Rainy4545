@@ -1,28 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="342" viewBox="0 0 1120 342" role="img" aria-labelledby="title description">
-<title id="title">Rainy — creating with AI</title><desc id="description">Original dark terminal-style profile banner with a blue-green rainy night motif.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1722"/><stop offset="1" stop-color="#152D3B"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#2FBC87" stop-opacity=".18"/><stop offset="1" stop-color="#2FBC87" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D5F9ED" stroke-opacity=".055"/></pattern>
-</defs>
-<rect width="1120" height="342" rx="24" fill="url(#bg)"/><rect width="1120" height="342" rx="24" fill="url(#grid)"/>
-<rect x="1.5" y="1.5" width="1117" height="339" rx="23" stroke="#34515D" stroke-width="3" fill="none"/>
-<circle cx="923" cy="153" r="198" fill="url(#glow)"/>
-<g transform="translate(52 36)" font-family="DejaVu Sans Mono, Consolas, monospace">
-<rect width="1016" height="45" rx="14" fill="#1B2B39" stroke="#37505F"/>
-<circle cx="24" cy="22" r="6" fill="#F18686"/><circle cx="44" cy="22" r="6" fill="#DFC976"/><circle cx="64" cy="22" r="6" fill="#7AD6AA"/>
-<text x="508" y="27" fill="#A2BEC5" text-anchor="middle" font-size="15">rainy@github:~  /  profile</text>
-<text x="992" y="27" text-anchor="end" font-size="14" fill="#9CE8C1">BUILDING</text>
-<text x="10" y="106" fill="#72DDA9" font-size="20">$ whoami</text>
-<text x="6" y="188" fill="#EAF6F5" font-size="88" font-weight="700" letter-spacing="-7">Rainy<tspan fill="#68DFA3" font-size="60">.</tspan></text>
-<text x="10" y="223" fill="#B5D2D5" font-size="24">Creating with AI · Learning by building</text>
-<text x="11" y="265" fill="#8FE2B7" font-size="15">“Just keep myself. Learning in AI.”</text>
-<rect x="350" y="252" width="10" height="17" fill="#68DFA3" opacity=".8"/>
-</g>
-<g transform="translate(788 93)">
-  <path d="M36 123 C5 123 -4 100 6 79 C11 66 27 54 45 56 C49 23 81 5 108 22 C128 9 160 23 168 49 C196 45 217 66 214 89 C231 103 220 127 196 127Z" stroke="#65DFA6" stroke-width="3" fill="#1B3C3E"/>
-  <circle cx="74" cy="83" r="4" fill="#BAF7DD"/><circle cx="152" cy="83" r="4" fill="#BAF7DD"/><path d="M99 91Q113 103 126 91" stroke="#BAF7DD" stroke-width="3" stroke-linecap="round" fill="none"/>
-  <path d="M49 145L41 164 M108 145L100 172 M166 145L158 164" stroke="#63BDCD" stroke-width="5" stroke-linecap="round"/>
-  <path d="M33 184 Q113 170 196 184" stroke="#527E83" stroke-width="3" stroke-linecap="round" fill="none"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="316" viewBox="0 0 1120 316" role="img" aria-labelledby="title desc">
+  <title id="title">Rainy — learn, build, iterate</title>
+  <desc id="desc">Original dark terminal banner with mint typography, a small rain-cloud circuit illustration, and three learning tracks: systems, AI, and geo plus web.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#0b131c"/>
+      <stop offset="1" stop-color="#132d39"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#65e5ab"/>
+      <stop offset="1" stop-color="#7bd6ea"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#59d8ae" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#59d8ae" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a4e9db" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1118" height="314" rx="24" fill="url(#bg)" stroke="#38505d" stroke-width="2"/>
+  <rect x="2" y="2" width="1116" height="312" rx="23" fill="url(#grid)"/>
+  <ellipse cx="896" cy="152" rx="224" ry="148" fill="url(#halo)"/>
+  <path d="M24 54H1096" stroke="#304754"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <circle cx="42" cy="28" r="5.5" fill="#f49f9f"/>
+    <circle cx="60" cy="28" r="5.5" fill="#e8d183"/>
+    <circle cx="78" cy="28" r="5.5" fill="#78dda9"/>
+    <text x="99" y="33" font-size="14" fill="#a5bec7">rainy@github / profile</text>
+    <rect x="936" y="14" width="157" height="28" rx="14" fill="#153c35" stroke="#316654"/>
+    <circle cx="951" cy="28" r="4" fill="#79e5ac"/>
+    <text x="965" y="33" font-size="13" fill="#a3f5c7">LEARNING MODE</text>
+    <text x="52" y="102" font-size="19" fill="#78e4ad">$ whoami</text>
+    <text x="48" y="183" font-size="94" font-weight="700" letter-spacing="-6" fill="#effaf9">Rainy<tspan fill="#78e4ad">.</tspan></text>
+    <text x="54" y="229" font-size="24" font-weight="500" fill="#c7e4e5">Learn. Build. Iterate.</text>
+    <text x="54" y="258" font-size="17" fill="#a9c6cd">AI-assisted creation · learning by building</text>
+    <rect x="54" y="280" width="290" height="3" rx="1.5" fill="url(#accent)"/>
+  </g>
+  <g transform="translate(720 76)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <rect width="373" height="210" rx="18" fill="#101e29" stroke="#3a5663" stroke-width="1.5"/>
+    <path d="M0 38H373" stroke="#2d4855"/>
+    <text x="18" y="25" font-size="13" fill="#a4bfc8">focus.txt</text>
+    <g fill="#78e4ad" font-size="14" font-weight="700">
+      <text x="18" y="67">01</text><text x="18" y="105">02</text><text x="18" y="143">03</text>
+    </g>
+    <g font-size="17" fill="#e6f4f4">
+      <text x="54" y="67">Systems</text><text x="54" y="105">AI engineering</text><text x="54" y="143">Geo + web</text>
+    </g>
+    <path d="M18 80H355M18 118H355M18 156H355" stroke="#253d49" stroke-dasharray="4 5"/>
+    <text x="18" y="188" font-size="12" fill="#a4bfc8">// a work in progress</text>
+    <rect x="171" y="177" width="7" height="14" rx="1" fill="#78e4ad"/>
+    <g transform="translate(273 51)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 50h60c11 0 17-7 17-17S80 16 70 16C65 4 54 0 43 4 35 7 29 12 27 22 16 20 6 25 4 36 3 45 7 50 11 50Z" stroke="#78e4ad" stroke-width="2.8" fill="#163830"/>
+      <path d="M25 62l-5 11m23-11-5 15m23-15-5 11" stroke="#7bd6ea" stroke-width="3"/>
+      <circle cx="30" cy="35" r="2" fill="#aef2d0" stroke="none"/>
+      <circle cx="60" cy="35" r="2" fill="#aef2d0" stroke="none"/>
+      <path d="M40 39q5 4 10 0" stroke="#aef2d0" stroke-width="1.5"/>
+    </g>
+  </g>
 </svg>

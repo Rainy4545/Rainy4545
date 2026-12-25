@@ -1,77 +1,24 @@
 <div align="center">
 
-[![Rainy — Creating with AI](./assets/profile-hero.svg)](https://github.com/Rainy4545)
+[![Rainy — AI-assisted creation, learning by building](./assets/profile-hero.svg)](https://github.com/Rainy4545)
 
-[🇨🇳 中文](./README.md) &nbsp;·&nbsp; **[🇬🇧 English](./README.en.md)**
+[中文](./README.md) &nbsp;·&nbsp; **[English](./README.en.md)**
 
-An ordinary person building the world with AI-assisted creation. Learning by turning ideas into working things.
+Hi, I'm **Rainy**. I use AI to help turn ideas into projects that work and can be understood.
 
-[About me](#about-me) · [What I build](#what-i-build) · [Featured projects](#featured-projects) · [Tech stack](#tech-stack) · [Data panel](#data-panel)
+[Featured projects](#featured-projects) · [What I explore](#what-i-explore) · [Tech stack](#tech-stack) · [Data panel](#data-panel) · [About me](#about-me)
 
-![LAST COMMIT](https://img.shields.io/github/last-commit/Rainy4545/Rainy4545?style=for-the-badge&label=LAST%20COMMIT&color=2EA043&labelColor=0d1117)
-![FOLLOWERS](https://img.shields.io/github/followers/Rainy4545?style=for-the-badge&logo=github&label=FOLLOWERS&color=2EA043&labelColor=0d1117)
-![STATUS](https://img.shields.io/badge/STATUS-BUILDING-2EA043?style=for-the-badge&labelColor=0d1117)
+![LAST COMMIT](https://img.shields.io/github/last-commit/Rainy4545/Rainy4545?style=flat-square&label=LAST%20COMMIT&color=2EA043&labelColor=0d1117)
+![FOLLOWERS](https://img.shields.io/github/followers/Rainy4545?style=flat-square&logo=github&label=FOLLOWERS&color=2EA043&labelColor=0d1117)
+![STATUS](https://img.shields.io/badge/STATUS-BUILDING-2EA043?style=flat-square&labelColor=0d1117)
 
 </div>
 
 ---
 
-## About me
-
-`Rainy` &nbsp;·&nbsp; `#OpenSource` `#Competition` `#AIcreation`
-
-- 🎯 **Role**: An ordinary person building the world with AI-assisted creation.
-- 💻 **Languages**: C · C++ · Python · SQL · HTML · JavaScript · TypeScript.
-- 🛠 **Build & debug**: CMake, MinGW-w64, vcpkg, Git, gdb.
-- 📡 **Learning**: C/C++ systems programming, AI engineering and full-stack delivery.
-- 📬 **Contact**: [rai9792284@gmail.com](mailto:rai9792284@gmail.com)
-
-<details>
-<summary>💻 Open Rainy's terminal</summary>
-
-```console
-rainy@github:~$ ssh rainy@github
-> Access granted. welcome to the other side.
-
-rainy@github:~$ whoami
-Rainy — an ordinary person building the world with AI-assisted creation
-
-rainy@github:~$ cat /etc/motd
-"Just keep myself. Learning in AI." · #OpenSource #Competition #AIcreation
-
-rainy@github:~$ uptime
-up since 2025-07 · still compiling...
-```
-
-</details>
-
-## What I build
-
-<p align="center">
-  <img src="./assets/focus-map.svg" alt="Rainy's three learning directions: systems, AI engineering, geo visualization and full-stack development" width="100%" />
-</p>
-
-| Track | What I am exploring |
-|---|---|
-| **Systems programming** | Building from scratch with C/C++, CMake, vcpkg and gdb. |
-| **AI engineering** | Connecting models to real products through GIS retrieval, Qwen agents and data visualization. |
-| **Full-stack delivery** | React 19, TypeScript, FastAPI and PostgreSQL, from prototype to a usable site. |
-
-<details>
-<summary>🧭 Explore the engineering pipeline</summary>
-
-```mermaid
-flowchart LR
-    A["Geo / industry data"] --> B["GIS lookup · Tianditu"]
-    B --> C["AI agent · Qwen"]
-    C --> D["Frontend · React 19 / TS"]
-    D --> E["Service · FastAPI"]
-    E --> F[(PostgreSQL)]
-```
-
-</details>
-
 ## Featured projects
+
+From geospatial data to AI applications and interactive websites, my public projects document what I've been learning and building.
 
 <!-- The existing script maintains public project data inside the PROJECTS markers. -->
 <!-- PROJECTS:START -->
@@ -85,9 +32,47 @@ flowchart LR
 <!-- PROJECTS:END -->
 
 > [!NOTE]
-> Competition and course projects are non-production code, written for learning, reproduction and discussion. No SLA, and not recommended for production use.
+> Competition, coursework and practice projects are primarily for learning, reproduction and discussion. They are not award claims or production service commitments.
 
-[Browse all public repositories →](https://github.com/Rainy4545?tab=repositories)
+[Browse my public repositories →](https://github.com/Rainy4545?tab=repositories)
+
+## What I explore
+
+<p align="center">
+  <img src="./assets/focus-map.svg" alt="Three learning directions: C/C++ systems programming, AI engineering with Qwen and Python, and GIS visualization with full-stack development" width="100%" />
+</p>
+
+| Track | What I am learning and exploring |
+| :--- | :--- |
+| **Systems programming** | C/C++ fundamentals and project organization; understanding builds, dependencies and debugging with CMake, vcpkg and gdb. |
+| **AI engineering** | Exploring Qwen agents, Python and real data scenarios, with a focus on how models fit into applications. |
+| **Geospatial visualization & full stack** | Using GIS as a starting point and learning React, TypeScript, FastAPI and PostgreSQL to turn data into usable interfaces. |
+
+<details>
+<summary><b>🧭 Explore · An engineering approach inspired by the public study platform</b></summary>
+
+From data organization to interactive presentation, exploring how GIS and AI can work with frontend and backend components. This diagram illustrates learning and engineering ideas, not a live deployment.
+
+```mermaid
+flowchart LR
+    D["Geo and cultural data"] --> G["GIS retrieval"]
+    D --> A["AI agent"]
+    G --> U["React / TS interface"]
+    A --> U
+    U --> S["FastAPI service"]
+    S --> P[("PostgreSQL")]
+```
+
+</details>
+
+<details>
+<summary><b>🛠 Explore · How I approach learning</b></summary>
+
+- **Understand the problem first**: clarify requirements, data and boundaries.
+- **Start with a minimal working version**: validate the core flow, then add interaction and detail.
+- **Then check and iterate**: read documentation, debug, record problems and refine reproducibility.
+
+</details>
 
 ## Tech stack
 
@@ -128,16 +113,7 @@ flowchart LR
 
 </div>
 
-## Learning and practice
-
-| Experience | Record |
-|---|---|
-| 🧭 Social practice | Xinjiang Footprint Map |
-| 🏺 Competition participation | Jingdezhen Ceramic Industry Analysis |
-| 🧩 Full-stack practice | Yongzhou Study Platform |
-| 🌱 Ongoing learning | Systems programming × AI engineering |
-
-<sub>These are project and learning records, not award or prize claims.</sub>
+<sub>Language icons and public repository data update automatically. Tools and frameworks reflect learning and project interests, not proficiency scores.</sub>
 
 ## Data panel
 
@@ -158,18 +134,51 @@ rainy@github:~$ sysinfo
 
 <!-- SYSINFO:END -->
 
-<sub>Plain-text snapshot · refreshed daily · no third-party statistics images</sub>
+<sub>Plain-text public snapshot · refreshed daily · this panel requires no third-party statistics image</sub>
+
+## About me
+
+`Rainy` &nbsp;·&nbsp; `#OpenSource` `#Competition` `#AIcreation`
+
+I'm steadily learning across systems programming, AI engineering and full-stack development. I like connecting theory with practice through small projects and discussing how public work is built.
+
+- **Languages**: C · C++ · Python · SQL · HTML · JavaScript · TypeScript
+- **Toolchain**: CMake · MinGW-w64 · vcpkg · Git · gdb
+- **Public practice**: Yongzhou Study Platform, Jingdezhen Ceramic Industry Analysis, Xinjiang Footprint Map
+- **Contact**: [Email](mailto:rai9792284@gmail.com) · [GitHub](https://github.com/Rainy4545)
 
 <details>
-<summary>🔒 Easter egg · Let AI roast my GitHub (third-party content, for fun only)</summary>
+<summary><b>💻 Open Rainy's simulated terminal</b></summary>
 
-<br/>
+```console
+rainy@github:~$ whoami
+Rainy — learning by building
 
-<a href="https://ghfind.com/u/rainy4545?ref=badge">
-  <img src="https://ghfind.com/api/card/rainy4545?theme=dark" alt="GitHub Roast by ghfind" width="600" />
-</a>
+rainy@github:~$ cat focus.txt
+systems programming
+AI engineering
+geo visualization & full-stack
 
-> Generated by [ghfind.com](https://ghfind.com). The text may change over time. Entertainment only, not my views.
+rainy@github:~$ echo $MOTTO
+Just keep myself. Learning in AI.
+```
+
+<sub>A static display, not a connection to a remote server.</sub>
+
+</details>
+
+<details>
+<summary><b>🎈 Extra widgets · for fun only</b></summary>
+
+<p align="center">
+  <a href="https://ghfind.com/u/rainy4545?ref=badge">
+    <img src="https://ghfind.com/api/card/rainy4545?theme=dark" alt="Third-party GitHub Roast entertainment card" width="600" />
+  </a>
+</p>
+
+Generated by [ghfind.com](https://ghfind.com); content may change, is for fun only and does not represent my views.
+
+![Visitor count](https://komarev.com/ghpvc/?username=Rainy4545&color=2EA043&label=ACCESS+COUNT&style=flat-square)
 
 </details>
 
@@ -179,6 +188,6 @@ rainy@github:~$ sysinfo
 
 **Just keep myself. Learning in AI.**
 
-![Visitor count](https://komarev.com/ghpvc/?username=Rainy4545&color=2EA043&label=ACCESS+COUNT&style=for-the-badge)
+Keep learning · Build with care · Keep iterating
 
 </div>

@@ -1,31 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="274" viewBox="0 0 1120 274" role="img" aria-labelledby="title desc">
-<title id="title">Three connected learning and building directions</title><desc id="desc">Systems programming, AI engineering and geo data visualization to full-stack products; based on the public profile's stated focus, not proficiency ratings.</desc>
-<rect width="1120" height="274" rx="22" fill="#101C28"/>
-<g font-family="Noto Sans CJK SC, Microsoft YaHei, DejaVu Sans, sans-serif" fill="#D6E9E9">
-<text x="34" y="41" font-size="25" font-weight="700">BUILD / LEARN / SHIP</text>
-<text x="34" y="65" font-size="13" fill="#87A2AF">The areas I keep exploring — a map of interests, not a skill score.</text>
-<g transform="translate(34 89)">
- <rect width="337" height="149" rx="16" fill="#172C38" stroke="#325663"/>
- <rect x="16" y="17" width="41" height="41" rx="10" fill="#214A43"/>
- <path d="M31 30L24 37L31 44M43 30L50 37L43 44" stroke="#8DE3B2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
- <text x="69" y="35" font-size="19" font-weight="700">Systems</text><text x="69" y="53" font-size="12" fill="#96B4BD">系统编程</text>
- <text x="17" y="91" font-size="15" fill="#DDEDEF">C / C++ · CMake · Git</text>
- <text x="17" y="116" font-size="14" fill="#A5C0C4">Build, debug, understand internals.</text>
-</g>
-<g transform="translate(391 89)">
- <rect width="337" height="149" rx="16" fill="#172C38" stroke="#325663"/>
- <rect x="16" y="17" width="41" height="41" rx="10" fill="#214A43"/>
- <path d="M26 37h22M37 26v22M29 29l16 16M45 29L29 45" stroke="#8DE3B2" stroke-width="2" stroke-linecap="round"/>
- <text x="69" y="35" font-size="19" font-weight="700">AI engineering</text><text x="69" y="53" font-size="12" fill="#96B4BD">AI 工程化</text>
- <text x="17" y="91" font-size="15" fill="#DDEDEF">Qwen · agents · Python</text>
- <text x="17" y="116" font-size="14" fill="#A5C0C4">Connect models with real workflows.</text>
-</g>
-<g transform="translate(748 89)">
- <rect width="338" height="149" rx="16" fill="#172C38" stroke="#325663"/>
- <rect x="16" y="17" width="41" height="41" rx="10" fill="#214A43"/>
- <path d="M25 30l8-4 8 4 8-4v18l-8 4-8-4-8 4zM33 26v18M41 30v18" stroke="#8DE3B2" stroke-width="2" fill="none" stroke-linejoin="round"/>
- <text x="69" y="35" font-size="19" font-weight="700">Geo + full stack</text><text x="69" y="53" font-size="12" fill="#96B4BD">地理可视化与全栈</text>
- <text x="17" y="91" font-size="15" fill="#DDEDEF">GIS · React · FastAPI · SQL</text>
- <text x="17" y="116" font-size="14" fill="#A5C0C4">Turn data into usable products.</text>
-</g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="286" viewBox="0 0 1120 286" role="img" aria-labelledby="title desc">
+  <title id="title">Rainy's learning map</title>
+  <desc id="desc">Three connected areas of interest: systems programming, AI engineering, and GIS visualization with full-stack development. This is not a proficiency rating.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#101b26"/>
+      <stop offset="1" stop-color="#172f3b"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0" stop-color="#74e2a9"/>
+      <stop offset="1" stop-color="#7bd6ea"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1118" height="284" rx="22" fill="url(#bg)" stroke="#36515e" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+    <text x="34" y="39" fill="#edf9f7" font-size="27" font-weight="700">LEARNING MAP</text>
+    <text x="34" y="62" fill="#b2c9d0" font-size="14">Interests in progress · not skill scores</text>
+    <path d="M34 78H1086" stroke="url(#line)" stroke-width="2" opacity=".65"/>
+    <g transform="translate(34 96)">
+      <rect width="337" height="164" rx="16" fill="#101f2b" stroke="#385866"/>
+      <rect x="17" y="17" width="48" height="48" rx="13" fill="#1c4238"/>
+      <path d="M33 34l-9 7 9 7m16-14 9 7-9 7m-5-18-6 23" stroke="#93f1bd" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="79" y="36" fill="#e9f7f5" font-size="20" font-weight="700">Systems</text>
+      <text x="79" y="56" fill="#a8c5cf" font-size="13">系统编程</text>
+      <text x="17" y="97" fill="#d5e9eb" font-size="16">C / C++ · CMake · Git</text>
+      <text x="17" y="121" fill="#a8c5cf" font-size="14">Build, debug, understand internals.</text>
+      <rect x="17" y="139" width="88" height="3" rx="1.5" fill="#74e2a9"/>
+      <text x="318" y="146" fill="#a8c5cf" text-anchor="end" font-size="12">01 / LEARN</text>
+    </g>
+    <g transform="translate(391 96)">
+      <rect width="337" height="164" rx="16" fill="#101f2b" stroke="#385866"/>
+      <rect x="17" y="17" width="48" height="48" rx="13" fill="#1a3e43"/>
+      <path d="M41 27v28m-14-14h28m-24-10 20 20m0-20L31 51" stroke="#8ddde7" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="41" cy="41" r="5" fill="#1a3e43" stroke="#c1f4f5" stroke-width="2"/>
+      <text x="79" y="36" fill="#e9f7f5" font-size="20" font-weight="700">AI engineering</text>
+      <text x="79" y="56" fill="#a8c5cf" font-size="13">AI 工程化</text>
+      <text x="17" y="97" fill="#d5e9eb" font-size="16">Qwen · agents · Python</text>
+      <text x="17" y="121" fill="#a8c5cf" font-size="14">Connect models to real workflows.</text>
+      <rect x="17" y="139" width="88" height="3" rx="1.5" fill="#7bd6ea"/>
+      <text x="318" y="146" fill="#a8c5cf" text-anchor="end" font-size="12">02 / BUILD</text>
+    </g>
+    <g transform="translate(748 96)">
+      <rect width="338" height="164" rx="16" fill="#101f2b" stroke="#385866"/>
+      <rect x="17" y="17" width="48" height="48" rx="13" fill="#1c4238"/>
+      <path d="M26 32l10-5 10 5 10-5v23l-10 5-10-5-10 5V32Zm10-5v23m10-18v23" stroke="#93f1bd" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="79" y="36" fill="#e9f7f5" font-size="20" font-weight="700">Geo + full stack</text>
+      <text x="79" y="56" fill="#a8c5cf" font-size="13">地理可视化与全栈</text>
+      <text x="17" y="97" fill="#d5e9eb" font-size="16">GIS · React · FastAPI · SQL</text>
+      <text x="17" y="121" fill="#a8c5cf" font-size="14">Turn data into usable interfaces.</text>
+      <rect x="17" y="139" width="88" height="3" rx="1.5" fill="#74e2a9"/>
+      <text x="319" y="146" fill="#a8c5cf" text-anchor="end" font-size="12">03 / ITERATE</text>
+    </g>
+  </g>
+</svg>
