@@ -1,8 +1,33 @@
 <div align="center">
 
+[![Rainy — Creating with AI](./assets/profile-hero.svg)](https://github.com/Rainy4545)
+
 **[🇨🇳 中文](./README.md)** &nbsp;·&nbsp; [🇬🇧 English](./README.en.md)
 
+用 AI 辅助创造世界的普通人。持续学习，把想法真正做出来。
+
+[关于我](#关于我) · [创造方向](#创造方向) · [精选项目](#精选项目) · [技术栈](#技术栈) · [数据面板](#数据面板)
+
+![LAST COMMIT](https://img.shields.io/github/last-commit/Rainy4545/Rainy4545?style=for-the-badge&label=LAST%20COMMIT&color=2EA043&labelColor=0d1117)
+![FOLLOWERS](https://img.shields.io/github/followers/Rainy4545?style=for-the-badge&logo=github&label=FOLLOWERS&color=2EA043&labelColor=0d1117)
+![STATUS](https://img.shields.io/badge/STATUS-BUILDING-2EA043?style=for-the-badge&labelColor=0d1117)
+
 </div>
+
+---
+
+## 关于我
+
+`Rainy` &nbsp;·&nbsp; `#开源` `#竞赛` `#AI创造`
+
+- 🎯 **定位**：致力于用 AI 辅助创造世界的普通人。
+- 💻 **语言**：C · C++ · Python · SQL · HTML · JavaScript · TypeScript。
+- 🛠 **构建与调试**：CMake、MinGW-w64、vcpkg、Git、gdb。
+- 📡 **正在学习**：C/C++ 系统编程、AI 工程化与全栈交付。
+- 📬 **联系**：[rai9792284@gmail.com](mailto:rai9792284@gmail.com)
+
+<details>
+<summary>💻 打开 Rainy 的终端</summary>
 
 ```console
 rainy@github:~$ ssh rainy@github
@@ -18,34 +43,22 @@ rainy@github:~$ uptime
 up since 2025-07 · still compiling...
 ```
 
-<div align="center">
+</details>
 
-<!-- 动态状态条：数字由 GitHub 实时提供，不用手改。
-     任何一块裂图就删掉对应那行，正文完全不受影响。
-     注：绿色用 #2EA043 而不是 #00FF41 —— shields 的文字固定白色，霓虹绿底上读不清。 -->
+## 创造方向
 
-![LAST COMMIT](https://img.shields.io/github/last-commit/Rainy4545/Rainy4545?style=for-the-badge&label=LAST%20COMMIT&color=2EA043&labelColor=0d1117)
-![FOLLOWERS](https://img.shields.io/github/followers/Rainy4545?style=for-the-badge&logo=github&label=FOLLOWERS&color=2EA043&labelColor=0d1117)
-![STATUS](https://img.shields.io/badge/STATUS-BUILDING-2EA043?style=for-the-badge&labelColor=0d1117)
+<p align="center">
+  <img src="./assets/focus-map.svg" alt="Rainy 的三条学习路线：系统编程、AI 工程化、地理可视化与全栈" width="100%" />
+</p>
 
-</div>
+| 方向 | 现在在探索什么 |
+|---|---|
+| **系统编程** | C/C++ 从零构建：CMake 组织工程、vcpkg 管理依赖、gdb 定位问题。 |
+| **AI 工程化** | 将大模型融入真实产品，通过 GIS 检索、千问智能体与数据可视化连接数据与用户。 |
+| **全栈交付** | React 19、TypeScript、FastAPI 与 PostgreSQL，从原型到可用站点。 |
 
----
-
-## `01` 身份
-
-- 🎯 `定位` · 致力于用 AI 辅助创建世界的普通人
-- 💻 `语言` · C · C++ · Python · SQL · HTML · JavaScript · TypeScript
-- 🛠 `工具链` · CMake · MinGW-w64 · vcpkg · Git · gdb
-- 📡 `正在学` · C/C++ 系统编程 · AI 工程化
-- 🔑 `关键词` · `#开源` `#竞赛` `#AI创造`
-- 📬 `联系` · [rai9792284@gmail.com](mailto:rai9792284@gmail.com)
-
----
-
-## `02` 在造什么
-
-一条从数据到产品的管线：
+<details>
+<summary>🧭 展开查看工程管线</summary>
 
 ```mermaid
 flowchart LR
@@ -56,64 +69,11 @@ flowchart LR
     E --> F[(PostgreSQL)]
 ```
 
-| 方向 | 现在到哪一步 |
-|---|---|
-| **系统编程** | C/C++ 从零构建：CMake 组织工程、vcpkg 管依赖、gdb 定位问题 |
-| **AI 工程化** | 把大模型接进真实产品：GIS 检索 + 千问智能体 + 数据可视化 |
-| **全栈交付** | React 19 · FastAPI · PostgreSQL，从原型到能打开的站点 |
+</details>
 
----
+## 精选项目
 
-## `03` 技术栈
-
-<!-- 语言徽章由 scripts/update-profile.mjs 从各仓库的真实语言字节统计自动生成，
-     projects.json 里的 declaredLanguages 作为补充（比如正在学、但还没提交过的语言）。
-     框架和工具链 GitHub 拿不到，只能在 projects.json 的 stack / toolchain 里声明。 -->
-
-<div align="center">
-
-**语言**
-
-<!-- LANG:START -->
-
-![Stack](https://skillicons.dev/icons?i=c,cpp,python,ts,html,css,bash,postgres)
-
-<!-- LANG:END -->
-
-**框架 & 数据**
-
-<!-- STACK:START -->
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![千问 AI](https://img.shields.io/badge/千问_AI-6E4AFF?style=flat-square)
-![天地图 GIS](https://img.shields.io/badge/天地图_GIS-2E7D32?style=flat-square)
-
-<!-- STACK:END -->
-
-**构建 & 调试**
-
-<!-- TOOLS:START -->
-
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
-![MinGW-w64](https://img.shields.io/badge/MinGW--w64-0078D6?style=flat-square&logo=windows&logoColor=white)
-![vcpkg](https://img.shields.io/badge/vcpkg-5C2D91?style=flat-square)
-![gdb](https://img.shields.io/badge/gdb-A42E2B?style=flat-square&logo=gnu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-<!-- TOOLS:END -->
-
-</div>
-
----
-
-## `04` 精选项目
-
-<!-- 这张表由 scripts/update-profile.mjs 自动生成：每次 push + 每天定时各刷一次。
-     改 projects.json 就能调顺序和中英文简介；新发布的仓库会自动补到表尾，
-     做过的项目即使仓库下线了也留在台账里（标记为「已归档」）。 -->
-
+<!-- 自动更新：脚本负责 PROJECTS 标记内的公开项目数据。 -->
 <!-- PROJECTS:START -->
 
 | 项目 | 说明 | 技术 |
@@ -127,28 +87,61 @@ flowchart LR
 > [!NOTE]
 > 竞赛 / 课程项目为非生产级代码，以学习、复现和交流为目的；不承诺 SLA，也不建议直接用于生产环境。
 
----
+[查看所有公开仓库 →](https://github.com/Rainy4545?tab=repositories)
 
-## `05` 成就
+## 技术栈
 
+<!-- LANG / STACK / TOOLS 区块由原自动更新脚本维护。 -->
 <div align="center">
 
-<!-- 这些是「做过什么」的项目标签，不是获奖记录 —— 不写名次、不写奖级。 -->
+**语言**
 
-![社会实践](https://img.shields.io/badge/🏆_社会实践-疆小岚足迹地图-2EA043?style=for-the-badge&labelColor=0d1117)
-![大赛](https://img.shields.io/badge/🏅_大赛参赛-景德镇产业分析-2EA043?style=for-the-badge&labelColor=0d1117)
-![全栈](https://img.shields.io/badge/🧩_全栈项目-永州研学平台-2EA043?style=for-the-badge&labelColor=0d1117)
-![学习](https://img.shields.io/badge/📡_持续学习-系统编程_×_AI_工程化-2EA043?style=for-the-badge&labelColor=0d1117)
+<!-- LANG:START -->
+
+![Stack](https://skillicons.dev/icons?i=c,cpp,python,ts,html,css,bash,postgres)
+
+<!-- LANG:END -->
+
+**框架与数据**
+
+<!-- STACK:START -->
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![千问 AI](https://img.shields.io/badge/千问_AI-6E4AFF?style=flat-square)
+![天地图 GIS](https://img.shields.io/badge/天地图_GIS-2E7D32?style=flat-square)
+
+<!-- STACK:END -->
+
+**构建与调试**
+
+<!-- TOOLS:START -->
+
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![MinGW-w64](https://img.shields.io/badge/MinGW--w64-0078D6?style=flat-square&logo=windows&logoColor=white)
+![vcpkg](https://img.shields.io/badge/vcpkg-5C2D91?style=flat-square)
+![gdb](https://img.shields.io/badge/gdb-A42E2B?style=flat-square&logo=gnu&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+<!-- TOOLS:END -->
 
 </div>
 
----
+## 学习与实践
 
-## `06` 数据面板
+| 经历 | 记录 |
+|---|---|
+| 🧭 社会实践 | 疆小岚足迹地图 |
+| 🏺 竞赛参赛 | 景德镇陶瓷产业分析项目 |
+| 🧩 全栈实践 | 永州研学平台 |
+| 🌱 持续学习 | 系统编程 × AI 工程化 |
 
-<!-- 数字全部从 GitHub 实时统计：仓库数、关注者、星标、起算月、语言分布。
-     这段是纯文本 + 代码块，不依赖任何第三方，永远不会裂图。 -->
+<sub>记录已参与的项目与学习过程，不代表获奖或奖级。</sub>
 
+## 数据面板
+
+<!-- SYSINFO 仍由原有 GitHub Actions 自动生成，只记录脚本统计的公开项目。 -->
 <!-- SYSINFO:START -->
 
 ```console
@@ -165,25 +158,10 @@ rainy@github:~$ sysinfo
 
 <!-- SYSINFO:END -->
 
-<sub>纯文本快照 · 每日自动刷新 · 零第三方图片依赖</sub>
-
-<!-- 这里原本有三张第三方卡片（github-readme-stats ×2 + github-profile-trophy）。
-     2026-12 实测已全部不可用：GitHub 的 camo 代理取不到 *.vercel.app，
-     页面直接渲染出 "Error Fetching Resource"。这是公共实例长期过载导致的服务端失败，
-     不是你这边的问题，改 v=N 换缓存键也救不回来。
-     想再试一次就把下面三行取消注释，但大概率还是坏的：
-
-     ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Rainy4545&show_icons=true&theme=github_dark&hide_rank=true&locale=cn&card_width=440)
-     ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rainy4545&layout=compact&theme=github_dark&locale=cn&card_width=320)
-     ![Trophy](https://github-profile-trophy-liard-delta.vercel.app/?username=Rainy4545&theme=algolia&no-frame=true&column=4&margin-w=8)
--->
-
----
-
-## `07` 彩蛋 · 让 AI 吐槽我的 GitHub
+<sub>纯文本快照 · 每日自动刷新 · 不依赖第三方统计图片</sub>
 
 <details>
-<summary>🔒 点开看彩蛋 · 第三方内容，仅供娱乐</summary>
+<summary>🔒 彩蛋 · 让 AI 吐槽我的 GitHub（第三方内容，仅供娱乐）</summary>
 
 <br/>
 
@@ -191,13 +169,15 @@ rainy@github:~$ sysinfo
   <img src="https://ghfind.com/api/card/rainy4545?theme=dark" alt="GitHub Roast by ghfind" width="600" />
 </a>
 
-> 卡片由 [ghfind.com](https://ghfind.com) 第三方生成，内容可能随时间变化，纯属娱乐，不代表本人观点。
+> 卡片由 [ghfind.com](https://ghfind.com) 第三方生成，随时间变化，仅供娱乐，不代表本人观点。
 
 </details>
 
 ---
 
 <div align="center">
+
+**Just keep myself. Learning in AI.**
 
 ![Visitor count](https://komarev.com/ghpvc/?username=Rainy4545&color=2EA043&label=ACCESS+COUNT&style=for-the-badge)
 

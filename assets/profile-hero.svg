@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="342" viewBox="0 0 1120 342" role="img" aria-labelledby="title description">
+<title id="title">Rainy — creating with AI</title><desc id="description">Original dark terminal-style profile banner with a blue-green rainy night motif.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1722"/><stop offset="1" stop-color="#152D3B"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#2FBC87" stop-opacity=".18"/><stop offset="1" stop-color="#2FBC87" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#D5F9ED" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="1120" height="342" rx="24" fill="url(#bg)"/><rect width="1120" height="342" rx="24" fill="url(#grid)"/>
+<rect x="1.5" y="1.5" width="1117" height="339" rx="23" stroke="#34515D" stroke-width="3" fill="none"/>
+<circle cx="923" cy="153" r="198" fill="url(#glow)"/>
+<g transform="translate(52 36)" font-family="DejaVu Sans Mono, Consolas, monospace">
+<rect width="1016" height="45" rx="14" fill="#1B2B39" stroke="#37505F"/>
+<circle cx="24" cy="22" r="6" fill="#F18686"/><circle cx="44" cy="22" r="6" fill="#DFC976"/><circle cx="64" cy="22" r="6" fill="#7AD6AA"/>
+<text x="508" y="27" fill="#A2BEC5" text-anchor="middle" font-size="15">rainy@github:~  /  profile</text>
+<text x="992" y="27" text-anchor="end" font-size="14" fill="#9CE8C1">BUILDING</text>
+<text x="10" y="106" fill="#72DDA9" font-size="20">$ whoami</text>
+<text x="6" y="188" fill="#EAF6F5" font-size="88" font-weight="700" letter-spacing="-7">Rainy<tspan fill="#68DFA3" font-size="60">.</tspan></text>
+<text x="10" y="223" fill="#B5D2D5" font-size="24">Creating with AI · Learning by building</text>
+<text x="11" y="265" fill="#8FE2B7" font-size="15">“Just keep myself. Learning in AI.”</text>
+<rect x="350" y="252" width="10" height="17" fill="#68DFA3" opacity=".8"/>
+</g>
+<g transform="translate(788 93)">
+  <path d="M36 123 C5 123 -4 100 6 79 C11 66 27 54 45 56 C49 23 81 5 108 22 C128 9 160 23 168 49 C196 45 217 66 214 89 C231 103 220 127 196 127Z" stroke="#65DFA6" stroke-width="3" fill="#1B3C3E"/>
+  <circle cx="74" cy="83" r="4" fill="#BAF7DD"/><circle cx="152" cy="83" r="4" fill="#BAF7DD"/><path d="M99 91Q113 103 126 91" stroke="#BAF7DD" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M49 145L41 164 M108 145L100 172 M166 145L158 164" stroke="#63BDCD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M33 184 Q113 170 196 184" stroke="#527E83" stroke-width="3" stroke-linecap="round" fill="none"/>
+</g>
+</svg>
